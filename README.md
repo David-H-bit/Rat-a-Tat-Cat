@@ -1,26 +1,24 @@
 # Rat-a-Tat-Cat
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Status](https://img.shields.io/badge/status-in%20development-yellow?style=for-the-badge)
+![Status](https://img.shields.io/badge/status-completed-brightgreen?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)
 
-A Python implementation of the classic Rat-a-Tat-Cat card game where players compete to achieve the lowest score over three rounds.
+A Python implementation of the classic Rat-a-Tat-Cat card game where players compete to achieve the lowest score over six rounds.
 
 ## Features
 
-- **Multi-round gameplay**: Three-round tournament system with cumulative scoring
-- **Player vs Computer**: Challenge an AI opponent with basic strategic logic
-- **Card management**: Draw and replace mechanics with partial hand visibility
-- **Score calculation**: Automatic scoring with lowest total wins
+- **Multi-round gameplay**: Six-round game system with cumulative scoring
+- **Player vs Computer**: Challenge an AI opponent with basic strategic logic (keeps picking cards until it has a score lower than 10 currently)
+- **Card management**: Draw and replace mechanics with only 2 cards being visible
+- **Score calculation**: After the 6 rounds, all the scores of each round are totaled into a final score and whoever has the lowest score, wins
 
 ## Current Status
 
-This project is **work in progress** with several known issues:
+This project is **finished** but it has some polishing issues that I might return to later:
 
-- Action cards (Swap, Peek, Take 2) are not fully implemented
-- Code contains variable shadowing and could benefit from better DRY principles
-- Game flow and turn sequence could be clearer
-- Computer AI strategy needs refinement
+- Action cards (Swap, Peek, Take 2) are not implemented for the computer AI
+- Code is overall messy and all over the place, some DRY that could/should be cleaned up
 
 ## How to Run
 
@@ -30,7 +28,7 @@ python rat_a_tat_cat.py
 
 ## Gameplay
 
-Each player starts with 4 cards (2 face-down). Players take turns drawing cards and deciding whether to replace existing cards. The goal is to achieve the lowest total score across three rounds.
+Each player starts with 4 cards (2 face-down). Players take turns drawing cards and deciding whether to replace existing cards. The goal is to achieve the lowest total score across six rounds. There are three action cards; Take 2 let's you take 2 cards before your turn ends, swap lets you swap one of your cards with the card of the computer, peek let's you see a hidden card of your deck.
 
 ---
 
